@@ -6,6 +6,7 @@ To use these shaderpacks you first need Optifine. Then simply download the pack 
 ***
 
 ![Village house](https://i.ibb.co/FY0JgY9/2020-02-08-21-25-35.png)
+This even scrambles entity textures:
 ![Scrambled entities!](https://i.ibb.co/ZcFsWdP/2020-02-08-21-26-22.png)
 
 ***
